@@ -57,10 +57,10 @@ python calculator.py
 
 **Sample interaction:**
 ```
-Enter first number: 12
-Enter second number: 4
+Enter first number: 10
+Enter second number: 10
 Choose operation (+, -, *, /): *
-Result: 48.0
+Result: 100.0
 ```
 
 ---
